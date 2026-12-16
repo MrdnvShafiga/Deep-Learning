@@ -19,4 +19,4 @@ Techniques and Models
 •	Training practices: train/validation/test splits, early stopping, learning-rate scheduling, mixed precision, data augmentation
 •	Evaluation: accuracy, Dice score, mAP, cosine similarity
 Tech Stack
-Python · PyTorch · torchvision · torchmetrics · Ultralytics · HuggingFace Transformers and Tokenizers · scikit-learn · OpenCV · NumPy · Pandas · Matplotlib
+Python · PyTorch · torchvision · torchmetrics · Ultralytics · HuggingFace Transformers and Tokenizers -learn · OpenCV · NumPy · Pandas · Matplotlib
